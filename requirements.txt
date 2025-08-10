@@ -1,0 +1,5 @@
+# For local development (Node + npm required). If using Python tooling for deployment, install these OS-level deps:
+# - Node.js 18+
+# - npm 9+
+# This file is a placeholder because you asked for requirements.txt.
+# The project is a React/Vite app; real deps are in package.json.
